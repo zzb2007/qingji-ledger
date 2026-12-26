@@ -1,0 +1,27 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keystores, signing secrets & binaries
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Personal ledger backups & databases
+*.db
+*.sqlite
+*backup*.json
